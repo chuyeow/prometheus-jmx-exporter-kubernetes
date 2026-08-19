@@ -1,3 +1,5 @@
+
+
 # Prometheus JMX Exporter container for Kubernetes
 
 This is a Docker container intended to be run in the same pod as your Java containers, to export their metrics for Prometheus.
@@ -7,7 +9,7 @@ The default `CMD` copies over the required [JMX Exporter](https://github.com/pro
 ## Files available
 
 * `$SHARED_VOLUME_PATH/jmx_prometheus_javaagent.jar`: the [JMX Exporter](https://github.com/prometheus/jmx_exporter) javaagent JAR file.
-* `$SHARED_VOLUME_PATH/config/*.yaml`: example config files for the exporter.
+* `$SHARED_VOLUME_PATH/configs/*.yaml`: example config files for the exporter.
     * I only bothered to copy over the [example Kafka config from upstream](https://github.com/prometheus/jmx_exporter/blob/master/example_configs/kafka-0-8-2.yml) because that's what I was using.
 
 ## Using this as a Kubernetes Init Container
